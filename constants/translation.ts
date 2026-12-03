@@ -69,36 +69,71 @@ export const homeSectionTranslation = (language: LanguageType) => {
         educationTitle: "Education",
         experienceTitle: "Experience",
         skillsTitle: "Skills",
+        jobTitle: "Full Stack Software Developer",
+        profile:
+          "Full Stack Software Developer with a Master's degree in Software Engineering, specialized in designing and building web, mobile and desktop applications. Experienced in frontend and backend development, UI/UX design, API integration and database management. Proficient with modern development technologies and able to design software solutions tailored to user needs. Autonomous and rigorous, with strong analytical and problem-solving skills.",
         education: [
-          {
-            degree: "Bachelor's degree in Computer Science",
-            years: "2017-2020",
-            institution: "Ibn Khaldun - Tiaret",
-          },
           {
             degree: "Master's degree in Software Engineering",
             years: "2020-2022",
-            institution: "Ibn Khaldun - Tiaret",
+            institution: "Ibn Khaldoun University - Tiaret",
+          },
+          {
+            degree: "Bachelor's degree in Computer Systems",
+            years: "2017-2020",
+            institution: "Ibn Khaldoun University - Tiaret",
           },
         ],
         experience: [
           {
-            title: "Freelancer",
-            years: "June 2023 - December 2024",
+            title: "Full Stack Developer — EduConnectUp",
+            years: "Jun 2025 - Present",
+            details: [
+              "Built a digital platform for recruitment and application management.",
+              "Frontend: Next.js, React, TypeScript and Material UI.",
+              "Backend: Supabase, PostgreSQL, REST APIs, Edge Functions, Webhooks.",
+              "UI/UX design and interactive Figma mockups; responsive interfaces.",
+              "Authentication, roles and permissions; dashboards for each user type.",
+              "Stripe and AI integrations, SEO optimization, testing, maintenance.",
+            ],
             description:
-              "Specialized in building responsive web and mobile apps and providing digital design services for visually appealing, user-friendly interfaces.",
+              "Design and development of a digital platform for recruitment and application management. Frontend with Next.js, React, TypeScript and Material UI; backend with Supabase and PostgreSQL. UI/UX design and interactive mockups in Figma, REST APIs, Edge Functions and Webhooks, authentication with roles and permissions, dashboards for candidates, recruiters and companies, Stripe and AI integrations, and SEO optimization.",
           },
           {
-            title: "Full Stack Developer at Scholia",
-            years: "December 2024 – Present",
+            title: "Full Stack Developer — Study Contact",
+            years: "Feb 2025 - Jan 2026 · Algiers",
+            details: [
+              "Built and maintained web applications (Next.js, React, TypeScript).",
+              "Frontend and backend features with responsive interfaces (NextUI).",
+              "Database integration, services and REST APIs with Appwrite.",
+              "Bug fixing, performance optimization and continuous improvement.",
+            ],
             description:
-              "Building a platform for students to submit admissions, upload documents, and communicate with schools using Next.js, Tailwind CSS, and Appwrite.",
+              "Development and maintenance of web applications: frontend and backend features, modern responsive interfaces, database integration, services and APIs, bug fixing and performance optimization. Stack: Next.js, React, TypeScript, Appwrite, NextUI.",
           },
           {
-            title: "Front-End Developer at Vosyn",
-            years: "January 2025 – April 2025",
+            title: "Frontend Developer (Internship) — Vosyn",
+            years: "Jan 2025 - Apr 2025",
+            details: [
+              "Developed and improved user interfaces with Next.js and JavaScript.",
+              "Built reusable UI components with Material UI (MUI).",
+              "Analyzed and fixed frontend bugs, display and behavior issues.",
+              "Improved the user experience; source control with Git and GitHub.",
+            ],
             description:
-              "Worked on fixing bugs, developing responsive UIs with Material UI (MUI), and contributing to a video/audio player section for smooth playback and interaction.",
+              "Developed and improved user interfaces with Next.js and JavaScript, built reusable UI components with Material UI (MUI), fixed frontend bugs and display issues, and optimized the user experience. Source control with Git and GitHub.",
+          },
+          {
+            title: "Computer Science Teacher — Groupement Scolaire Kateb",
+            years: "Jan 2024 - Jul 2024 · Algiers",
+            details: [
+              "Taught the fundamentals of algorithmics and programming logic.",
+              "Trained students in Python programming, including desktop GUI apps.",
+              "Introduced relational database design and management with SQL.",
+              "Supervised students on practical projects and problem solving.",
+            ],
+            description:
+              "Taught algorithmics, programming logic and Python. Supervised students in designing and building applications, including desktop GUIs with Python, and introduced relational database design and management with SQL.",
           },
         ]
         
@@ -110,30 +145,71 @@ export const homeSectionTranslation = (language: LanguageType) => {
         educationTitle: "Éducation",
         experienceTitle: "Expérience",
         skillsTitle: "Compétences",
+        jobTitle: "Développeur logiciel Full Stack",
+        profile:
+          "Développeur logiciel Full Stack titulaire d'un Master en Génie logiciel, spécialisé dans la conception et le développement d'applications web, mobiles et desktop. Expérience en développement frontend et backend, conception UI/UX, intégration d'API et gestion de bases de données. Maîtrise des technologies modernes de développement et capacité à concevoir des solutions logicielles adaptées aux besoins des utilisateurs. Autonome et rigoureux, doté d'un bon esprit d'analyse et de solides compétences en résolution de problèmes.",
         education: [
-          {
-            degree: "Licence en Informatique",
-            years: "2017-2020",
-            institution: "Ibn Khaldun - Tiaret",
-          },
           {
             degree: "Master en Génie Logiciel",
             years: "2020-2022",
-            institution: "Ibn Khaldun - Tiaret",
+            institution: "Université Ibn Khaldoun - Tiaret",
+          },
+          {
+            degree: "Licence en Systèmes Informatiques",
+            years: "2017-2020",
+            institution: "Université Ibn Khaldoun - Tiaret",
           },
         ],
         experience: [
           {
-            title: "Freelance sur Fiverr/Upwork",
-            years: "2022-2024",
+            title: "Développeur Full Stack — EduConnectUp",
+            years: "Juin 2025 - Aujourd'hui",
+            details: [
+              "Développement d'une plateforme de recrutement et de gestion des candidatures.",
+              "Frontend : Next.js, React, TypeScript et Material UI.",
+              "Backend : Supabase, PostgreSQL, API REST, fonctions Edge, Webhooks.",
+              "Conception UI/UX et maquettes interactives Figma ; interfaces responsives.",
+              "Authentification, rôles et permissions ; tableaux de bord par profil.",
+              "Intégration de Stripe et de l'IA, optimisation SEO, tests, maintenance.",
+            ],
             description:
-              "Freelance expérimenté spécialisé dans la création d'applications Web et mobiles réactives. J'offre également des services de conception numérique professionnels pour créer des interfaces visuellement attrayantes et conviviales. Dévoué à fournir des solutions de haute qualité adaptées aux besoins des clients.",
+              "Conception et développement d'une plateforme numérique dédiée au recrutement et à la gestion des candidatures. Frontend avec Next.js, React, TypeScript et Material UI ; backend avec Supabase et PostgreSQL. Conception UI/UX et maquettes interactives avec Figma, API REST, fonctions Edge et Webhooks, authentification avec rôles et permissions, tableaux de bord pour les candidats, recruteurs et entreprises, intégration de Stripe et de solutions d'IA, et optimisation SEO.",
           },
           {
-            title: "Professeur d'Informatique",
-            years: "2023-2024",
+            title: "Développeur Full Stack — Study Contact",
+            years: "Févr. 2025 - Janv. 2026 · Alger",
+            details: [
+              "Développement et maintenance d'applications web (Next.js, React, TypeScript).",
+              "Fonctionnalités frontend et backend, interfaces responsives (NextUI).",
+              "Intégration de bases de données, services et API REST avec Appwrite.",
+              "Correction de bugs, optimisation des performances, amélioration continue.",
+            ],
             description:
-              "Professeur d'informatique expérimenté proposant des cours en Python, développement web (HTML, CSS, et JavaScript) et bases de données. Passionné par l'aide aux étudiants pour comprendre des concepts complexes et développer des compétences pratiques. Dévoué à fournir des leçons engageantes et complètes adaptées aux divers besoins d'apprentissage.",
+              "Développement et maintenance d'applications web : fonctionnalités frontend et backend, interfaces modernes et responsives, intégration de bases de données, services et API, correction de bugs et optimisation des performances. Stack : Next.js, React, TypeScript, Appwrite, NextUI.",
+          },
+          {
+            title: "Développeur Frontend (Stage) — Vosyn",
+            years: "Janv. 2025 - Avr. 2025",
+            details: [
+              "Développement et amélioration des interfaces avec Next.js et JavaScript.",
+              "Création de composants UI réutilisables avec Material UI (MUI).",
+              "Analyse et correction des bugs frontend, d'affichage et de comportement.",
+              "Optimisation de l'expérience utilisateur ; code géré avec Git et GitHub.",
+            ],
+            description:
+              "Développement et amélioration des interfaces utilisateur avec Next.js et JavaScript, création de composants UI réutilisables avec Material UI (MUI), correction de bugs et d'anomalies d'affichage, et optimisation de l'expérience utilisateur. Gestion du code source avec Git et GitHub.",
+          },
+          {
+            title: "Professeur d'informatique — Groupement Scolaire Kateb",
+            years: "Janv. 2024 - Juil. 2024 · Alger",
+            details: [
+              "Enseignement de l'algorithmique et de la logique de programmation.",
+              "Formation à la programmation Python, dont des applications desktop.",
+              "Initiation à la conception et à la gestion de bases de données avec SQL.",
+              "Encadrement des étudiants sur des projets pratiques.",
+            ],
+            description:
+              "Enseignement de l'algorithmique, de la logique de programmation et de Python. Encadrement des étudiants dans la conception et le développement d'applications, dont des interfaces graphiques desktop avec Python, et initiation à la conception et à la gestion de bases de données relationnelles avec SQL.",
           },
         ],
       },

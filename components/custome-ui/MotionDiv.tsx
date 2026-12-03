@@ -1,6 +1,10 @@
 import React, { ReactNode } from 'react'
 import {Variants, motion} from "framer-motion"
-const MotionDiv = ({children}:{children:ReactNode}) => {
+// fill: stretch to the remaining height of a flex column parent.
+// amount: share of the element that must be visible before it animates in
+// (use a small value for sections that can be taller than the screen).
+const MotionDiv = ({children,fill=false,amount=0.8}:{children:ReactNode,fill?:boolean,amount?:number}) => {
+    const fillClass = fill ? 'flex-1 flex flex-col' : ''
     const divVariants: Variants = {
         offscreen: {
           opacity:0,
@@ -17,14 +21,14 @@ const MotionDiv = ({children}:{children:ReactNode}) => {
     }
   return (
     <motion.div
-    className=''
+    className={fillClass}
     layout
     initial="offscreen"
     whileInView="onscreen"
-    viewport={{ once: true, amount: 0.8 }}
-    
+    viewport={{ once: true, amount }}
+
     >
-     <motion.div variants={divVariants} >
+     <motion.div variants={divVariants} className={fillClass}>
         {
         children
         }

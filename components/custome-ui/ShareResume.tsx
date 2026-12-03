@@ -29,7 +29,14 @@ import { IoMdMail } from "react-icons/io"
 export function ShareResume() {
     const {language}=useLanguageStore()
     const [isCopy, setisCopy] = useState(false)
-    const url=`${process.env.NEXT_PUBLIC_URL}/resume`
+    // Build the link from the address the visitor is actually on, so it is
+    // correct on any domain and does not depend on NEXT_PUBLIC_URL being set.
+    const [url, setUrl] = useState(
+      process.env.NEXT_PUBLIC_URL ? `${process.env.NEXT_PUBLIC_URL}/resume` : ''
+    )
+    useEffect(() => {
+      setUrl(`${window.location.origin}/resume`)
+    }, [])
     const handleCopyLink=async()=>{
         await navigator.clipboard.writeText(url)
         setisCopy(true)
@@ -70,7 +77,7 @@ export function ShareResume() {
             </Label>
             <Input
               id="link"
-              defaultValue="https://www.tayebhatem.site"
+              value={url}
               readOnly
             />
           </div>

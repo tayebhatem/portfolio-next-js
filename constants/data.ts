@@ -46,7 +46,7 @@ export const projects: ProjectType[] = [
     },
     thumbnail: '/assets/cridi.PNG',
     github: 'https://github.com/tayebhatem/credit-platfrom',
-    url: 'https://www.cridi.online',
+    url: 'https://cridi.vercel.app',
     tools: ['react', 'next js', 'tailwind', 'Appwrite'],
     type: 'web'
   },
@@ -62,7 +62,6 @@ export const projects: ProjectType[] = [
     },
     thumbnail: '/assets/cridi-mobile.jpg',
     github: 'https://github.com/tayebhatem/cridi-app',
-    url: 'https://play.google.com/store/apps/details?id=com.tayebhatem.cridi',
     tools: ['react native', 'expo', 'appwrite', 'firebase'],
     type: 'mobile',
   },
@@ -114,6 +113,7 @@ export const projects: ProjectType[] = [
     tools: ['react', 'next js', 'tailwind', 'Clerk'],
     type: 'web',
   },
+  /* Hidden until the app is redeployed on Vercel (live link returns DEPLOYMENT_NOT_FOUND)
   {
     slug: 'auth-js-system',
     name: {
@@ -125,11 +125,12 @@ export const projects: ProjectType[] = [
       fr: "Ce site web d'authentification avancée, construit avec Next.js et stylisé avec Tailwind CSS, utilise React, Prisma et PostgreSQL pour des fonctionnalités robustes. Utilisant Auth.js v5, la plateforme offre une authentification sécurisée des utilisateurs avec prise en charge des connexions Google et GitHub. Il inclut des fonctionnalités telles que la confirmation de compte par e-mail avec vérification de token, l'authentification à deux facteurs (2FA) et un processus de réinitialisation de mot de passe sécurisé utilisant des tokens. Ce système complet garantit une expérience d'authentification des utilisateurs fiable et sécurisée sur tous les appareils."
     },
     thumbnail: '/assets/authsystem.PNG',
-    github: 'https://github.com/tayebhatem/nextjs-auth-system',
-    url: 'https://auth-system-nextjs.vercel.app',
+    github: 'https://github.com/tayebhatem/next-js-auth-system',
+    url: 'https://next-js-auth-system-lime.vercel.app',
     tools: ['react', 'next js', 'tailwind', 'prisma', 'postgresql'],
     type: 'web'
   }
+  */
   
 ];
 
@@ -162,13 +163,13 @@ export const projects: ProjectType[] = [
     'git'
   ]
   export const skills=[
-    'JavaScript, TypeScript, Python, Java, Php',
-    'HTML ,CSS, Tailwind CSS',
-    'React, React Native, Expo go, Node.js, Vite, Express',
-    'Git, GitHub, Firebase, Prisma, Clerk, Appwrite, Supabase, RESTful APIs',
-    'MySQL, MongoDB, PostgreSQL',
-    'Figma, Adobe Illustrator, Vs Code',
-    'UI/UX Design, Redux, Zustand, Web scraping, Third Party Libraries, WordPress, CMS'
+    'JavaScript, TypeScript, Python, Java, SQL',
+    'React.js, Next.js, React Native, Expo, Node.js, Vite, Redux, Zustand',
+    'HTML5, CSS3, Tailwind CSS, Material UI (MUI)',
+    'Supabase, Appwrite, PostgreSQL, REST APIs, Webhooks',
+    'Git, GitHub, Vercel, Docker, Stripe',
+    'Figma, UI Design, Prototyping, Interactive Mockups, Responsive Design, UX',
+    'Application Architecture, Authentication & Permissions, Testing, Maintenance, AI Integration'
   ]
 
   export const languages:LanguageType[]=[
@@ -187,32 +188,31 @@ export const projects: ProjectType[] = [
   export const technicalSkills:SkillType[] = [
     {
       title: { en: "Languages", fr: "Langages" },
-      skills:  'JavaScript, TypeScript, Python, Java , Php'
+      skills:  'JavaScript, TypeScript, Python, Java, SQL'
     },
     {
       title: { en: "Frameworks & Libraries", fr: "Frameworks & Bibliothèques" },
-      skills:'React, React Native, Expo go, Node.js,Vite, Express'
+      skills:'React.js, Next.js, React Native, Expo, Node.js, Vite, Redux, Zustand'
     },
     {
       title: { en: "Styling", fr: "Styles" },
-      skills: 'HTML ,CSS, Tailwind CSS, Bootstrap, shadcn ui'
+      skills: 'HTML5, CSS3, Tailwind CSS, Material UI (MUI)'
+    },
+    {
+      title: { en: "Backend & Databases", fr: "Backend & Bases de Données" },
+      skills: 'Supabase, Appwrite, PostgreSQL, REST APIs, Webhooks'
     },
     {
       title: { en: "Tools & Platforms", fr: "Outils & Plateformes" },
-      skills: 'Git, GitHub, Firebase, Prisma, Clerk, Appwrite, Supabase, RESTful APIs,Wordpress'
+      skills: 'Git, GitHub, Vercel, Docker, Stripe'
     },
     {
-      title: { en: "Database Management", fr: "Gestion de Bases de Données" },
-      skills: 'MySQL, MongoDB, PostgreSQL'
+      title: { en: "Design", fr: "Conception" },
+      skills: 'Figma, UI Design, Prototyping, Interactive Mockups, Responsive Design, UX'
     },
-   
     {
       title: { en: "Others", fr: "Autres" },
-      skills: 'UI/UX Design, Redux, Zustand, Web scraping,Third Party Libraries'
-    },
-    {
-      title: { en: "Design Tools", fr: "Outils de Conception" },
-      skills: 'Figma, Adobe Illustrator'
+      skills: 'Application Architecture, Authentication & Permissions, Testing, Maintenance, AI Integration'
     }
   ];
   
@@ -230,14 +230,14 @@ export const projects: ProjectType[] = [
         en:'English',
         fr:'Anglais'
       },
-      level:2
+      level:3
     },
     {
       name:{
         en:'French',
         fr:'Français'
       },
-      level:1
+      level:2
     },
    
   ]

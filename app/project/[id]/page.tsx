@@ -4,6 +4,7 @@ import { projects } from '@/constants/data';
 import useLanguageStore from '@/stores/useLanguageStore';
 import Link from 'next/link';
 import React, { useEffect, useState } from 'react'
+import { FaGithub } from 'react-icons/fa';
 import { IoLogoGooglePlaystore } from 'react-icons/io5';
 import { RxExternalLink } from "react-icons/rx";
 
@@ -41,6 +42,10 @@ const ProjectPage = ({params}:{params:{id:string}}) => {
 
      <div className=''>
      {
+        !project?.url ? <Link href={project?.github || ''} className='flex flex-row items-center gap-x-2 text-muted-foreground'>
+        <FaGithub size={20}/>
+          GitHub
+        </Link>:
         project?.type==='web' ?  <Link href={project?.url || ''} className='flex flex-row items-center gap-x-2 text-muted-foreground'>
         <RxExternalLink size={20}/>
           Live Preview

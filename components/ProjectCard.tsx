@@ -46,9 +46,11 @@ const ProjectCard = ({project}:{project:ProjectType}) => {
 </div>
     <div className='flex flex-row justify-between items-center'>
     <div className="flex flex-row gap-x-4 justify-end py-2">
+    {project.url && (
     <Link href={project.url}>
   {project.type==='web'?<FaLink className="w-5 h-5 text-muted-foreground"/>:<IoLogoGooglePlaystore className="w-5 h-5 text-muted-foreground" />}
   </Link>
+    )}
    <Link href={project.github}>
    <FaGithub className="w-5 h-5 text-muted-foreground"/>
    </Link>

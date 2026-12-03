@@ -10,7 +10,7 @@ export interface ProjectType {
     };
     thumbnail: string;
     github: string;
-    url: string;
+    url?: string;
     tools: string[];
     type: string;
   }
