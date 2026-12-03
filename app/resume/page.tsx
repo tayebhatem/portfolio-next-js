@@ -5,7 +5,7 @@ import { ScrollArea, ScrollBar } from "@/components/ui/scroll-area";
 import { languageSpeak, technicalSkills } from "@/constants/data";
 import { aboutSectionTranslation } from "@/constants/translation";
 import useLanguageStore from "@/stores/useLanguageStore";
-import React, { useRef } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import {
   FaPhone,
   FaLocationDot,
@@ -27,9 +27,16 @@ const ResumePage = () => {
 
   const resumeRef = useRef<HTMLDivElement>(null);
   const { toPDF, targetRef } = usePDF({ filename: "cv.pdf" });
+  // The site font is set by a class on <body>. The print window has its own
+  // <body>, so pass the same class on or the CV prints in a fallback font.
+  const [bodyClass, setBodyClass] = useState("");
+  useEffect(() => {
+    setBodyClass(document.body.className);
+  }, []);
   const handlePrint = useReactToPrint({
     content: () => resumeRef.current,
     documentTitle: "Tayeb Hatem - CV",
+    bodyClass,
     // Print as one full A4 page: keep the background colors, and force every
     // section visible (sections not yet scrolled into view are still hidden
     // by their entrance animation and would otherwise print blank).
@@ -81,10 +88,10 @@ const ResumePage = () => {
           ref={resumeRef}
         >
           <div
-            className={`bg-primary p-6 space-y-2 col-span-1 flex flex-col items-center h-full`}
+            className={`bg-primary px-6 py-5 space-y-2 col-span-1 flex flex-col items-center h-full`}
           >
             <MotionDiv>
-              <div className="rounded-full overflow-hidden size-36 border-[6px] border-white ">
+              <div className="rounded-full overflow-hidden size-32 border-[6px] border-white ">
                 <img src="/assets/profile.jpg" className="object-center" />
               </div>
             </MotionDiv>
@@ -146,10 +153,12 @@ const ResumePage = () => {
                 </h1>
                 {aboutTranslation.education.map((item, index) => (
                   <div key={index}>
-                    <h1 className="text-base font-medium text-white">
+                    <h1 className="text-sm font-semibold text-white">
                       {item.degree}
                     </h1>
-                    <h3 className="text-white font-medium">{item.years}</h3>
+                    <h3 className="text-white text-sm font-medium">
+                      {item.years}
+                    </h3>
                     <p className="text-white text-sm ">{item.institution}</p>
                   </div>
                 ))}
@@ -219,7 +228,7 @@ const ResumePage = () => {
             </div>
           </div>
 
-          <div className="bg-white w-full col-span-2 flex flex-col gap-y-2  px-4 py-6">
+          <div className="bg-white w-full col-span-2 flex flex-col gap-y-2  px-4 py-5">
             <MotionDiv>
               <div className="space-y-1 ">
                 <TypingAnimation
@@ -254,7 +263,7 @@ const ResumePage = () => {
                 </h1>
                 <div className="flex-1 flex flex-col overflow-y-clip">
                   {aboutTranslation.experience.map((item, index) => (
-                    <div className="relative flex flex-auto gap-x-4 py-1.5 " key={index}>
+                    <div className="relative flex flex-auto gap-x-4 py-1 " key={index}>
                       <div
                         className={`before:content-[''] before:-left-1 before:top-3.5 before:absolute before:rounded-full before:w-3 before:h-3 before:bg-primary
                                      after:content-[''] after:absolute  after:top-4 after:w-1 after:h-full after:bg-primary`}
